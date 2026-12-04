@@ -4,4 +4,4 @@ Ein kostenloses deutschsprachiges Point-and-Click-Adventure im Browser: https://
 
 Rechtsklick schaut Dinge an. Der wichtigste Klick im Spiel.
 
-Dieses Repository enthält nur das gebaute Spiel. Build 2d197ac.
+Dieses Repository enthält nur das gebaute Spiel. Build 18b8c2a.
